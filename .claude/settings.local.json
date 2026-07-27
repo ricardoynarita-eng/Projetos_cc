@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process \"C:\\\\Curso\\\\CloudCode\\\\projeto1\\\\index.html\")",
+      "Bash(npm -v)",
+      "Bash(npx *)",
+      "Bash(rm -rf /c/Users/nirva/AppData/Local/Temp/claude/C--Curso-CloudCode-projeto1/c38f7964-eaba-415e-a44c-1db256c27a1a/scratchpad/nextjs-scaffold)",
+      "Bash(mkdir -p /c/Users/nirva/AppData/Local/Temp/claude/C--Curso-CloudCode-projeto1/c38f7964-eaba-415e-a44c-1db256c27a1a/scratchpad/nextjs-scaffold)",
+      "Bash(npm run *)",
+      "Bash(py --version)",
+      "Bash(winget --version)",
+      "Bash(winget search *)",
+      "Bash(winget install *)",
+      "Bash(\"C:/Users/nirva/AppData/Local/Programs/Python/Python314/python.exe\" --version)",
+      "Bash(\"C:/Users/nirva/AppData/Local/Programs/Python/Python314/python.exe\" -m pip install msal requests)",
+      "PowerShell(npx ctx7 setup)",
+      "PowerShell(npx ctx7 setup --help)",
+      "PowerShell(npx ctx7 setup --claude --mcp -p -y)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "Bash(claude mcp *)",
+      "Bash(git check-ignore *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "context7"
+  ]
+}
