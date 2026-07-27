@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PetLar 🐾
+
+Landing page para um pet shop/clínica veterinária, apresentando serviços de banho e tosa, consultas veterinárias, hospedagem e loja de produtos para pets.
+
+Este repositório contém dois itens sem relação entre si:
+
+- **`index.html`** — um arquivo HTML estático isolado, não conectado à aplicação Next.js.
+- **A aplicação PetLar** (App Router) — o projeto principal, em `src/app/`.
+
+## Tecnologias
+
+- [Next.js 16](https://nextjs.org) (App Router, Turbopack)
+- [React 19](https://react.dev)
+- [TypeScript](https://www.typescriptlang.org)
+- [Tailwind CSS v4](https://tailwindcss.com) (via `@tailwindcss/postcss`)
+- [ESLint 9](https://eslint.org) (flat config)
+- Fonte [Geist](https://vercel.com/font) via `next/font`
+
+## Estrutura
+
+- `src/app/layout.tsx` — layout raiz, metadata e fontes.
+- `src/app/page.tsx` — página principal (hero, serviços, diferenciais, depoimento, CTA de contato).
+- `src/app/globals.css` — estilos globais e tokens do Tailwind.
+- Alias de import `@/*` aponta para `src/*` (ver `tsconfig.json`).
 
 ## Getting Started
 
-First, run the development server:
+Instale as dependências e rode o servidor de desenvolvimento:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no navegador para ver o resultado.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Comandos
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` — inicia o servidor de desenvolvimento (Turbopack).
+- `npm run build` — build de produção.
+- `npm run start` — roda o build de produção.
+- `npm run lint` — executa o ESLint.
 
-## Learn More
+Não há suíte de testes configurada.
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+A forma mais simples de fazer deploy é usando a [Vercel](https://vercel.com/new), criadora do Next.js. Veja a [documentação de deploy do Next.js](https://nextjs.org/docs/app/building-your-application/deploying) para mais detalhes.
